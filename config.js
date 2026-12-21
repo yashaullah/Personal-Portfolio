@@ -13,7 +13,7 @@ window.PORTFOLIO_CONFIG = {
 
   // 3) Social links. These open the real pages.
   //    LinkedIn is the platform home page until you paste your own profile link.
-  LINKEDIN: "https://www.linkedin.com/",
+  LINKEDIN: "https://www.linkedin.com/in/yashaullah-soomro-a0250b403?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   GITHUB: "https://github.com/yashaullah",
   INSTAGRAM: "https://www.instagram.com/yashaullah_soomro_/",
 };
